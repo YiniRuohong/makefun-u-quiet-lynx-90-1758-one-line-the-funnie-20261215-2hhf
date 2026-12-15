@@ -1,0 +1,13 @@
+{
+  "name": "makefun-u-quiet-lynx-90-1758-one-line-the-funnie-20261215-2hhf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-line bounty entry: the funniest reason you are running late today.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
